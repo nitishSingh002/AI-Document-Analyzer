@@ -12,7 +12,7 @@
   --blue-dark: #2849ba;
   --pale-blue: #eef2ff;
   --surface: #fff;
-  --shadow: 0 8px 24px rgb(24 42 76 / 5%);
+  --shadow: 0 9px 24px rgb(24 42 76 / 5%);
 }
 
 * { box-sizing: border-box; }
